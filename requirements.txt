@@ -1,0 +1,8 @@
+streamlit
+google-generativeai
+moviepy
+mediapipe
+openai-whisper
+opencv-python
+python-dotenv
+yt-dlp

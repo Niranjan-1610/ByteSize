@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.mp4
+*.zip
+cache/
+output_reels/
+.vscode/
+run.log
+test_output.py
